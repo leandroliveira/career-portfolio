@@ -1,0 +1,40 @@
+:root {
+  /* Light-Blueprint Canvas & Surface Palette */
+  --bg-canvas: #f5f8fc;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #eef3fa;
+  --bg-surface-future: #f0fdfa;
+
+  /* Grid & Hairlines */
+  --grid-line-minor: rgba(29, 78, 216, 0.045);
+  --grid-line-major: rgba(29, 78, 216, 0.09);
+  --border-subtle: #d4dfee;
+  --border-strong: #9fb4d4;
+  --border-future: #99f6e4;
+
+  /* Typography Ink */
+  --ink-primary: #0f172a;
+  --ink-secondary: #334155;
+  --ink-muted: #64748b;
+
+  /* Blueprint Accents */
+  --accent-primary: #1d4ed8;
+  --accent-primary-soft: rgba(29, 78, 216, 0.09);
+  --accent-secondary: #0284c7;
+  --accent-future: #0f766e;
+  --accent-future-soft: rgba(15, 118, 110, 0.1);
+  --accent-current: #15803d;
+  --accent-current-soft: rgba(21, 128, 61, 0.1);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout & Radii */
+  --container-max: 1180px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(29, 78, 216, 0.04);
+  --shadow-active: 0 4px 18px rgba(29, 78, 216, 0.12);
+}
